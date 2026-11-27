@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="CV de Konan Ebenezer Junior, développeur web." />
+    <title>CV — Konan Ebenezer Junior</title>
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+      body {
+        padding: 48px 20px;
+      }
+
+      .resume {
+        width: min(800px, 100%);
+        margin: auto;
+        padding: 56px;
+        background: white;
+        box-shadow: 0 16px 50px rgba(31, 29, 70, 0.1);
+      }
+
+      .resume h1 {
+        font-size: 2.8rem;
+      }
+
+      .resume h2 {
+        margin: 34px 0 12px;
+        font-size: 1.15rem;
+      }
+
+      .resume p,
+      .resume li {
+        color: var(--muted);
+        line-height: 1.7;
+      }
+
+      .resume ul {
+        padding-left: 20px;
+      }
+
+      .resume-actions {
+        width: min(800px, 100%);
+        margin: 20px auto;
+        display: flex;
+        justify-content: space-between;
+      }
+
+      .resume-actions a {
+        color: var(--violet);
+        font-weight: 700;
+      }
+
+      @media (max-width: 600px) {
+        .resume {
+          padding: 30px 24px;
+        }
+      }
+
+      @media print {
+        body {
+          padding: 0;
+          background: white;
+        }
+
+        .resume {
+          width: 100%;
+          padding: 0;
+          box-shadow: none;
+        }
+
+        .resume-actions {
+          display: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="resume-actions">
+      <a href="index.html#cv">← Retour au portfolio</a>
+      <button class="button button-primary" type="button" onclick="window.print()">
+        Imprimer / enregistrer en PDF
+      </button>
+    </div>
+    <main class="resume">
+      <p class="eyebrow"><span></span> Curriculum vitæ</p>
+      <h1>Konan Ebenezer Junior</h1>
+      <p>Développeur web · Technicien informatique</p>
+
+      <h2>Présentation</h2>
+      <p>
+        Développeur web intéressé par la création de sites et d'applications
+        accessibles, fonctionnels et adaptés aux besoins des utilisateurs.
+      </p>
+
+      <h2>Parcours professionnel</h2>
+      <ul>
+        <li>
+          Stage de technicien informatique, Hôtel Résidence IBIS, Marcory —
+          septembre 2024 (3 mois).
+        </li>
+        <li>Expérience en cybercafé — 2023.</li>
+      </ul>
+
+      <h2>Formation</h2>
+      <ul>
+        <li>BTS Informatique — Développeur d'Applications, 2026.</li>
+        <li>Formation intensive en informatique, septembre 2025.</li>
+        <li>Baccalauréat série D, 2022–2023.</li>
+      </ul>
+
+      <h2>Compétences</h2>
+      <ul>
+        <li>HTML, CSS et JavaScript</li>
+        <li>PHP et MySQL</li>
+        <li>Responsive design</li>
+        <li>Microsoft Office</li>
+        <li>ChatGPT, Claude et Gemini</li>
+      </ul>
+
+      <h2>Objectif professionnel</h2>
+      <p>
+        Développer des sites et applications web fonctionnels tout en mettant
+        à profit mes compétences en assistance informatique.
+      </p>
+
+      <h2>Contact</h2>
+      <p>
+        E-mail : <a href="mailto:konanebenezer009@gmail.com">konanebenezer009@gmail.com</a>
+        · Téléphone : <a href="tel:+2250502656650">+225 05 02 65 66 50</a>
+      </p>
+      <p>
+        LinkedIn :
+        <a href="https://www.linkedin.com/in/konan-ebenezer-670923452">konan-ebenezer-670923452</a>
+        · GitHub : <a href="https://github.com/kylliammm">kylliammm</a>
+      </p>
+    </main>
+  </body>
+</html>
